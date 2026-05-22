@@ -338,13 +338,13 @@ export default function Sidebar({
                 </div>
               </div>
               
-              <button 
+              {/* <button 
                 onClick={handleSave}
                 disabled={isSaving}
                 className="w-full flex items-center justify-center gap-2 px-3 py-1.5 bg-[#21262d] hover:bg-[#30363d] text-white text-[11px] font-semibold rounded border border-slate-700 transition-all disabled:opacity-50"
               >
                 <Save size={14} /> {isSaving ? "SAVING..." : "SAVE SNAPSHOT"}
-              </button>
+              </button> */}
             </div>
           )}
         </div>
